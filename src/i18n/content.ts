@@ -195,7 +195,7 @@ What matters to me:
 
 I collaborate best with teams that think long-term. Let's build systems that work *and* mean something.
 
-Open to freelance, collaborations, and conversations about decentralized tech.`,
+Open to full-time roles, part-time or project work, while I build Wiracocha Labs.`,
   es: `Escribo código con la misma precisión que alguna vez me levantó por el aire en una trapeza de circo.
 
 De cruzar Latinoamérica en bicicleta a actuar en circos y co-crear proyectos sostenibles, mi camino siempre ha sido sobre construir conexiones, entre personas, ideas, sistemas.
@@ -210,5 +210,5 @@ Lo que me importa:
 
 Colaboro mejor con equipos que piensan a largo plazo. Construyamos sistemas que funcionen *y* signifiquen algo.
 
-Abierto a freelance, colaboraciones y conversaciones sobre tecnología descentralizada.`,
+Abierto a tiempo completo, medio tiempo o por proyecto, mientras construyo Wiracocha Labs.`,
 };
